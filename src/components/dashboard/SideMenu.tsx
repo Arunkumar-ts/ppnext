@@ -1,6 +1,6 @@
 "use client";
 
-import { ExpandLess, ExpandMore } from "@/util/icons";
+import { ExpandLess, ExpandMore } from "@/style/icons";
 import { Box, Collapse, List, ListItem, ListItemButton, ListItemIcon, ListItemText, Typography } from "@mui/material";
 import { useRouter } from "next/navigation";
 import { useState } from "react";

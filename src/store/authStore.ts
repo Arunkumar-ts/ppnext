@@ -1,8 +1,8 @@
 import { create } from "zustand";
-import { AuthState, User } from "../types/user.types";
 import { devtools } from "zustand/middleware";
 import { jwtDecode } from "jwt-decode";
 import authService from "@/services/authService";
+import { AuthState, User } from "@/types";
 
 interface AuthStore extends AuthState {
      login: (credentials: { username: string; password: string }) => Promise<void>;

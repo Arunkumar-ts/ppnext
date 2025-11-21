@@ -1,5 +1,5 @@
 import { User } from "@/types/user.types";
-import { AccessTime, Business, CalendarToday, Close, Email, Person, Phone, Security } from "@/util/icons";
+import { AccessTime, Business, CalendarToday, Close, Email, Person, Phone, Security } from "@/style/icons";
 import { Avatar, Box, Button, Card, CardContent, Chip, Dialog, DialogActions, DialogContent, DialogTitle, IconButton, Stack, Typography } from "@mui/material";
 import React from "react";
 

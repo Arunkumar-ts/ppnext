@@ -11,7 +11,7 @@ import SettingsIcon from '@mui/icons-material/Settings';
 import LogoutIcon from '@mui/icons-material/Logout';
 import { usePathname, useRouter } from "next/navigation";
 import ProfitPeakLogo from "@/components/dashboard/ProfitPeakLogo";
-import { AccountBalance, AccountTree, Action, Badge, Balance, BOM, Calculate, Code, EventAvailable, GRN, Group, Inventory2, Module, Production, PurchaseOrder, Receipt, RequestForQuotation, Settings, StoreIcon, SupplierQuotation } from "@/util/icons";
+import { AccountBalance, AccountTree, Action, Badge, Balance, BOM, Calculate, Code, EventAvailable, GRN, Group, Inventory2, Module, Production, PurchaseOrder, Receipt, RequestForQuotation, Settings, StoreIcon, SupplierQuotation } from "@/style/icons";
 import { MenuItemComponent } from "@/components/dashboard/SideMenu";
 import UserProfileDialog from "@/components/dashboard/UserProfileDialog";
 import ChangePasswordDialog from "@/components/dashboard/ChangePasswordDialog";

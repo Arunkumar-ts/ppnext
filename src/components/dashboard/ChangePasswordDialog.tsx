@@ -14,7 +14,7 @@ import {
   Stack,
 } from '@mui/material';
 import authService, { ChangePasswordData3 } from '@/services/authService';
-import { Close, Lock, Visibility, VisibilityOff } from '@/util/icons';
+import { Close, Lock, Visibility, VisibilityOff } from '@/style/icons';
 
 interface ChangePasswordDialogProps {
   open: boolean;
